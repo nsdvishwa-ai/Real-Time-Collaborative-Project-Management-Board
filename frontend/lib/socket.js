@@ -1,8 +1,9 @@
 import { io } from "socket.io-client";
 
-const SOCKET_URL = process.env.NEXT_PUBLIC_SOCKET_URL || "http://localhost:8000";
+// HARDCODE THIS TEMPORARILY
+const SOCKET_URL = "https://real-time-collaborative-project-3p73.onrender.com";
 
 export const socket = io(SOCKET_URL, {
-  transports: ["websocket", "polling"], // Ensures clean handshake upgrade
+  transports: ["websocket", "polling"],
   autoConnect: true,
 });
